@@ -1,7 +1,73 @@
+@media screen and (min-width: 800px){
+    body{
+        background-color: var(--Blue-100);
+        background-image: url(../images/pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+    }
+
+    main{
+        width: 40vw;
+    }
+
+    .plan{
+        width: 30vw;
+    }
+
+    .button{
+        width: 30vw;
+    }
+
+    .button-cancel{
+        width: 30vw;
+    }
+}
+
 @media screen and (min-width: 1200px){
     body{
         background-color: var(--Blue-100);
         background-image: url(../images/pattern-background-desktop.svg);
         background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    main{
+        width: 30vw;
+    }
+
+    .plan{
+        width: 25vw;
+    }
+
+    .button{
+        width: 25vw;
+    }
+
+    .button-cancel{
+        width: 25vw;
+    }
+}
+
+@media screen and (min-width: 1440px){
+    body{
+        background-color: var(--Blue-100);
+        background-image: url(../images/pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    main{
+        width: 20vw;
+    }
+
+    .plan{
+        width: 15vw;
+    }
+
+    .button{
+        width: 15vw;
+    }
+
+    .button-cancel{
+        width: 15vw;
     }
 }
